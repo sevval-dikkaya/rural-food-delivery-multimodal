@@ -1,0 +1,35 @@
+# Public repository: the final analysis (Base2 v2) and the map creation code only.
+# Everything else in the project folder (data, results, figures, maps, documents) stays local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/analysis/
+/analysis/*
+!/analysis/modes_common.py
+!/analysis/params_excel.py
+!/analysis/07_representative_drones.py
+!/analysis/09_gis_households.py
+!/analysis/10_gis_maps.py
+!/analysis/11_restricted_land.py
+!/analysis/12_mode_drone_hub.py
+!/analysis/13_mode_van.py
+!/analysis/14_compare_modes.py
+!/analysis/15_mode_van_drones.py
+!/analysis/16_mode_van_hub.py
+!/analysis/17_mode_bus_drones.py
+!/analysis/18_mode_bus_hub.py
+!/analysis/19_mode_bus_robots.py
+!/analysis/20_mixed_strategy.py
+!/analysis/25_same_coverage_scenario.py
+!/analysis/26_pickup_hybrid.py
+!/analysis/27_cost_sensitivity.py
+# hand-made input of step 07 (drone prices with sources)
+!/results/
+/results/*
+!/results/representative/
+/results/representative/*
+!/results/representative/prices.json
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,53 @@
+{
+  "LOW": {
+    "drone_usd": 7500,
+    "note": "Wing price not public; proxy = Matternet M2 suggested retail $7,500 (E4C 2024) [estimate]"
+  },
+  "MID": {
+    "drone_usd": 29000,
+    "note": "M3 price not public; proxy = A2Z RDSX Pelican, same 5 kg class, from $29,000 (2024) [list price]; M2 $7,500 as low bound"
+  },
+  "HIGH": {
+    "drone_usd": 25278,
+    "note": "FlyCart 30 $20,889 (Global Drone HQ 2026) + winch kit $4,389 [retailer prices]; price includes the two flight batteries; battery replacement not costed"
+  },
+  "params": {
+    "battery_usd_wh": 1.18,
+    "dock_usd": 17500.0,
+    "onbus_charge_w": 800.0,
+    "engine_alt_eff": 0.21
+  },
+  "dock_note": "DJI Dock 3 (vehicle-mountable): ~$15.9-19k dock alone (retailer search snippets, unverified); 55 kg; 800 W AC max; -30 to 50 C [S]",
+  "charge_note": "DJI Dock 3 max AC input 800 W [S]; Ford E-450 alternator 210 A (~2.9 kW gross) [S]",
+  "battery_note": "DJI DB2000 $2,340 / 1,984 Wh = $1.18/Wh [retailer price 2026]",
+  "sources": [
+    [
+      "Global Drone HQ: DJI FlyCart 30 listing",
+      "https://globaldronehq.com/products/dji-flycart-30-drone"
+    ],
+    [
+      "Global Drone HQ: FlyCart 30 winch kit",
+      "https://globaldronehq.com/products/dji-flycart-30-winch-system-kit"
+    ],
+    [
+      "Global Drone HQ: DB2000 battery",
+      "https://globaldronehq.com/products/dji-flycart-db2000-intelligent-flight-battery"
+    ],
+    [
+      "Engineering for Change: Matternet M2",
+      "https://www.engineeringforchange.org/solutions/product/matternet-m2"
+    ],
+    [
+      "DroneLife: A2Z RDSX Pelican launch (2023)",
+      "https://dronelife.com/2023/05/02/a2z-launches-the-rdsx-pelican-long-distance-delivery-drone/"
+    ],
+    [
+      "Matternet 2026 prospectus (cost target < $3/delivery)",
+      "https://investor.matternet.com/sec-filings/all-sec-filings/content/0001213900-26-087808/ea0301499-424b5_matternet.htm"
+    ],
+    [
+      "Revolution.aero: McKinsey 2023 cost per package $13.50 (1:1) vs $1.80 (1:20)",
+      "https://www.revolution.aero/deep_dive/building-a-drone-network-that-matters-to-people/"
+    ]
+  ]
+}
