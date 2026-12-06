@@ -19,8 +19,8 @@ pickup hybrid, an equal-coverage comparison and a cost sensitivity analysis.
 
 This repository holds the code for the map creation (the GIS layer of households, bus stops and hubs) and for the
 final analysis, which is the scenario `base2_s20` in the code (the report's base case, labeled "Base2 v2" in its
-sensitivity figures). Data, results, maps and figures are not included; the one exception is
-`results/representative/prices.json`, a hand-made input of step 07.
+sensitivity figures), together with their outputs: tables, GIS layers, maps and figures. The raw input data and the
+group's cost workbook are not included.
 
 ## Contents
 
@@ -88,7 +88,7 @@ The scripts read these inputs from `data/raw/`. In file names, `<county>` is the
 |---|---|
 | `tl_2020_42_tabblock20.zip`, `tl_2020_us_county.zip` | Census TIGER/Line 2020 [blocks for Pennsylvania](https://www2.census.gov/geo/tiger/TIGER2020/TABBLOCK20/tl_2020_42_tabblock20.zip) and [US counties](https://www2.census.gov/geo/tiger/TIGER2020/COUNTY/tl_2020_us_county.zip) |
 | `gis/census/tl_2024_<FIPS>_roads.zip` | Census [TIGER/Line 2024 roads](https://www2.census.gov/geo/tiger/TIGER2024/ROADS/) |
-| `gis/census/acs5_2024_bg_housing_vehicles_3counties.csv` | Prepared: ACS 2020–2024 5-year estimates by block group (tables B25001, B25002, B25003 and B25044). The code uses `geoid`, `cty` (county FIPS), `occ` (occupied units), `hh` (households) and `noveh` (households without a vehicle). |
+| `gis/census/acs5_2024_bg_housing_vehicles_3counties.csv` | Prepared: ACS 2020–2024 5-year estimates by block group (tables B25001, B25002, B25003 and B25044). The code uses `geoid` (12-digit block-group code), `cty` (five-digit county code, e.g. `42039`), `occ` (occupied units), `hh` (households) and `noveh` (households without a vehicle). |
 | `gis/usa_structures/usa_structures_<county>_<FIPS>.geojson` | FEMA [USA Structures](https://gis-fema.hub.arcgis.com/pages/usa-structures), queried by county on 25 Nov 2026 |
 | `gis/ms_buildings/usbuildings_v2/usbuildings_v2_<county>_<FIPS>.gpkg` | Prepared: [Microsoft US Building Footprints](https://github.com/microsoft/USBuildingFootprints) (Pennsylvania file), cut to each county, with the columns `lon`, `lat` and `area_m2` (square meters) |
 | `gis/transit/gtfs_catabus/`, `gis/transit/gtfs_fact/`, `gis/transit/gtfs_rideata/` | GTFS feeds of the [Crawford Area Transportation Authority](https://catabus.rideralerts.com/InfoPoint/gtfs-zip.ashx) (CATA), [Fayette Area Coordinated Transportation](https://fact.rideralerts.com/InfoPoint/gtfs-zip.ashx) (FACT) and the [Area Transportation Authority of North Central Pennsylvania](https://rideata.rideralerts.com/InfoPoint/gtfs-zip.ashx) (ATA, for Cameron), downloaded 25 Nov 2026 and unzipped into these folders (feed versions 20261030, 20260720 and 20261106 in `feed_info.txt`). The code uses the service of 7–11 December 2026 (`REF_WEEK` in step 09, `BUS["day"]` in `modes_common.py`); with a feed that does not cover these dates, change them. |
@@ -145,17 +145,25 @@ the final tables and draws the figures. Every run needs the scenario, for exampl
 `--plot`, and at the end of any run without `--county`), so empty that folder before you start step 27 again, but not
 between the parts of one split.
 
-## Outputs (not included)
+## Outputs
 
-- `data/processed/gis/`: `houses.csv`, `stops.csv`, `hubs.csv`, `pantries.csv`, and `three_counties.gpkg` with every
-  layer (for QGIS or ArcGIS); also `results/gis_summary.json` and `results/gis_validation.csv`.
-- `maps/`: the county maps.
-- `results/representative/`: the drone classes.
+The repository holds the outputs of the final run; running a script writes over them.
+
+- `data/processed/gis/`: `houses.csv` (the sampled households: synthetic points on real buildings, not program
+  participants), `stops.csv`, `hubs.csv`, `pantries.csv`, and `three_counties.gpkg` with every layer (for QGIS or
+  ArcGIS); also `results/gis_summary.json` and `results/gis_validation.csv`.
+- `maps/`: the county maps, as PNG and interactive HTML.
+- `results/representative/`: the drone classes (`drone_classes.csv` and `model_meta.json`), next to the input
+  `prices.json`.
 - `results/modes_base2_s20/`: the tables of every step. Examples: `summary.csv` (coverage, fleet, cost and emissions
   of each option), `suggested.csv` (every candidate option per county, with the recommended one flagged),
   `break_even.csv`, `same_coverage.csv`, `pickup_hybrid.csv`, `pickup_sites_used.csv` and the `sensitivity_*.csv`
-  files.
+  files. The parts that split runs of steps 26 and 27 write are not included.
 - `figures/base2_s20/`: the figures that steps 12, 14, 26 and 27 draw from their results.
+
+Outputs with data derived from OpenStreetMap (the pickup sites) or Microsoft Building Footprints (some household
+locations) are shared under the Open Database License (ODbL); OpenStreetMap data © OpenStreetMap contributors. The
+maps credit their Esri and OpenStreetMap basemap tiles.
 
 ## Method notes
 

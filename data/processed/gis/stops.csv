@@ -1,0 +1,352 @@
+county,stop_id,stop_name,weekday_trips_avg,weekday_trips_max,service_days,routes,lat,lon
+Crawford,1,Downtown Mall,101.0,107.0,5,Blue A | Blue B | Cochranton | Conneaut Lake | Green A | Green B | Meadville Titusville | Red A | Red B | Saegertown,41.639353,-80.154939
+Crawford,38,Erie Bank,81.0,81.0,5,Blue A | Blue B | Green A | Green B | Red A | Red B,41.638733,-80.152339
+Crawford,39,Center St and Market St,59.0,59.0,5,Blue A | Blue B | Green A | Green B | Saegertown,41.639459,-80.152821
+Crawford,40,Center St and Mulberry St,54.0,54.0,5,Blue A | Blue B | Green A | Green B,41.639731,-80.154125
+Crawford,4,CATA Office Meadville,41.0,41.0,5,Blue A | Green B | Red B,41.635982,-80.155753
+Crawford,44,Meadville Medical Center - Liberty Stree,32.4,42.0,5,Blue B | Cochranton | Meadville Titusville | Red A,41.642125,-80.146159
+Crawford,76,Park Ave and Clinton Ct,28.0,28.0,5,Blue A | Red B,41.63733,-80.152903
+Crawford,34,Willow St and Park Ave,28.0,28.0,5,Blue A | Green A,41.632153,-80.155342
+Crawford,37,Park Ave and Arch St (Vocelli),28.0,28.0,5,Green A | Red B,41.636503,-80.153206
+Crawford,30,Kerrtown,27.0,27.0,5,Green A | Green B,41.629436,-80.162992
+Crawford,31,Mercer Pk and Hope St,27.0,27.0,5,Green A | Green B,41.630522,-80.162256
+Crawford,333,Mercer Pk at PennDOT,27.0,27.0,5,Green A | Green B,41.621401,-80.168197
+Crawford,29,Mercer Pk at Mill St,27.0,27.0,5,Green A | Green B,41.627358,-80.164325
+Crawford,28,Mercer Pk at School District,27.0,27.0,5,Green A | Green B,41.622719,-80.167372
+Crawford,42,Park Ave and Steers St,27.0,27.0,5,Red A | Red B,41.640216,-80.151816
+Crawford,5,Active Aging,27.0,27.0,5,Blue A | Green B,41.635492,-80.154744
+Crawford,6,Holland Towers,27.0,27.0,5,Blue A | Green B,41.6333,-80.155603
+Crawford,9,Wesbury - Vernon Square,27.0,27.0,5,Green A | Green B,41.620969,-80.169933
+Crawford,41,Chestnut St and Market St,26.0,26.0,5,Blue B | Red A,41.638211,-80.153453
+Crawford,157,Diamond Park Square,18.0,18.0,5,Blue B | Saegertown,41.637819,-80.150781
+Crawford,46,N Main St and Beech Ln,18.0,18.0,5,Red A | Saegertown,41.644533,-80.14799
+Crawford,49,Allegheny College (N Main St Side),18.0,18.0,5,Red A | Saegertown,41.650889,-80.144317
+Crawford,55,Leslie Rd and N Main St,18.0,18.0,5,Red A | Saegertown,41.666842,-80.135192
+Crawford,409,TJ Maxx - Vernan Place,17.6,20.0,5,Conneaut Lake | Green A,41.622748,-80.198984
+Crawford,17,Walmart - Meadville,17.6,20.0,5,Conneaut Lake | Green A,41.621775,-80.213381
+Crawford,26,Vernon Place,17.6,20.0,5,Conneaut Lake | Green A,41.621556,-80.199706
+Crawford,143,Washington St and Penn St,15.0,18.0,5,Blue B | Meadville Titusville,41.640371,-80.139618
+Crawford,123,Williamson Rd and St. Brigids Cemetery,14.0,14.0,5,Blue A,41.621675,-80.137158
+Crawford,35,Park Ave and Poplar St,14.0,14.0,5,Green A,41.633722,-80.154261
+Crawford,107,S Main St and Poplar St,14.0,14.0,5,Blue A,41.633525,-80.151831
+Crawford,108,Poplar St and Liberty St,14.0,14.0,5,Blue A,41.633383,-80.149592
+Crawford,417,Spring St,14.0,14.0,5,Red B,41.64518,-80.16197
+Crawford,416,Race St,14.0,14.0,5,Red B,41.64671,-80.16257
+Crawford,109,Poplar St and East Al,14.0,14.0,5,Blue A,41.633164,-80.148536
+Crawford,110,Poplar St and Fairmont Ave,14.0,14.0,5,Blue A,41.632716,-80.146118
+Crawford,111,Fairview-Fairmont Apts,14.0,14.0,5,Blue A,41.630833,-80.147236
+Crawford,112,Meadville Medical Center Grove Street,14.0,14.0,5,Blue A,41.63345,-80.144922
+Crawford,113,Pine St and Spencer Alley,14.0,14.0,5,Blue A,41.634016,-80.145738
+Crawford,114,Pine St and East St,14.0,14.0,5,Blue A,41.634539,-80.148272
+Crawford,115,Liberty St and Poplar St,14.0,14.0,5,Blue A,41.634494,-80.149097
+Crawford,36,Park Ave and Pine Pl (Across from McDona,14.0,14.0,5,Green A,41.634789,-80.153871
+Crawford,341,Water Street,14.0,14.0,5,Green A,41.634383,-80.156823
+Crawford,105,Willow St and S Cottage Ave,14.0,14.0,5,Blue A,41.631803,-80.153778
+Crawford,116,Liberty St and Willow St,14.0,14.0,5,Blue A,41.631518,-80.150112
+Crawford,334,Arch St and Grove St,14.0,14.0,5,Blue A,41.63503,-80.144288
+Crawford,117,Liberty St and Lamont Dr,14.0,14.0,5,Blue A,41.622221,-80.152861
+Crawford,33,Before Willow,14.0,14.0,5,Green A,41.632392,-80.156519
+Crawford,32,Mercer Pk and French Creek Pkwy,14.0,14.0,5,Green A,41.632497,-80.159772
+Crawford,125,Morgan St and Ravine St,14.0,14.0,5,Blue A,41.626375,-80.136841
+Crawford,118,Liberty (Near Ranz),14.0,14.0,5,Blue A,41.617603,-80.150811
+Crawford,119,Liberty St and Arthur St,14.0,14.0,5,Blue A,41.615181,-80.149689
+Crawford,12,Conneaut Lake Rd At McDonalds,14.0,14.0,5,Green A,41.623594,-80.199939
+Crawford,120,Forest Green Apts,14.0,14.0,5,Blue A,41.615631,-80.145115
+Crawford,27,MBW,14.0,14.0,5,Green A,41.621197,-80.172675
+Crawford,10,Chovys,14.0,14.0,5,Green A,41.621417,-80.172336
+Crawford,22,McMath Ave and Perry Hwy,14.0,14.0,5,Green A,41.616414,-80.202519
+Crawford,106,S Main St and Davis St,14.0,14.0,5,Blue A,41.632561,-80.152203
+Crawford,104,Boileau Pl and Terrace St,14.0,14.0,5,Red B,41.64365,-80.152578
+Crawford,20,Murray Rd,14.0,14.0,5,Green A,41.621056,-80.207256
+Crawford,87,Baldwin Ave and Oak St,14.0,14.0,5,Red B,41.651892,-80.152639
+Crawford,98,Asbury Manor E,14.0,14.0,5,Red B,41.651822,-80.165753
+Crawford,97,Mosiertown Rd,14.0,14.0,5,Red B,41.652886,-80.174672
+Crawford,96,Technology Drive,14.0,14.0,5,Red B,41.656139,-80.173958
+Crawford,95,County Human Services-Bainbridge Technol,14.0,14.0,5,Red B,41.653792,-80.172259
+Crawford,94,Dunham Rd and Cree St,14.0,14.0,5,Red B,41.652138,-80.171936
+Crawford,93,Post 52,14.0,14.0,5,Red B,41.650079,-80.171654
+Crawford,92,Asbury Mnr W and Dunham Rd,14.0,14.0,5,Red B,41.647807,-80.171295
+Crawford,91,Dunham Rd and 102,14.0,14.0,5,Red B,41.644322,-80.168539
+Crawford,90,Spring St and 102,14.0,14.0,5,Red B,41.643386,-80.167175
+Crawford,100,Lyons St and Lincoln Ave,14.0,14.0,5,Red B,41.650733,-80.161503
+Crawford,89,Lord St and Spring St,14.0,14.0,5,Red B,41.647769,-80.15235
+Crawford,88,Baldwin Ave On Bridge,14.0,14.0,5,Red B,41.6493,-80.151542
+Crawford,86,Baldwin Ave and Echnoz Ave,14.0,14.0,5,Red B,41.654325,-80.153786
+Crawford,103,Terrace St and Reynolds Ave,14.0,14.0,5,Red B,41.646006,-80.153742
+Crawford,85,Baldwin Ave and Modern Ct,14.0,14.0,5,Red B,41.656869,-80.155045
+Crawford,84,Baldwin Ave and Westview Dr,14.0,14.0,5,Red B,41.660358,-80.156819
+Crawford,83,William Gill Commons,14.0,14.0,5,Red B,41.663678,-80.161458
+Crawford,82,Baldwin Ave and Dick St,14.0,14.0,5,Red B,41.653593,-80.15324
+Crawford,81,Baldwin Ave and Glenwood Ave,14.0,14.0,5,Red B,41.650285,-80.151804
+Crawford,80,Baldwin Ave and Prospect St,14.0,14.0,5,Red B,41.648987,-80.151206
+Crawford,8,Giant Eagle - Meadville,14.0,14.0,5,Green A | Green B,41.618739,-80.166761
+Crawford,79,Baldwin St and Allegheny St,14.0,14.0,5,Red B,41.647931,-80.150653
+Crawford,78,N Main St Near Trinity Lutheran Church,14.0,14.0,5,Red B,41.645209,-80.149857
+Crawford,77,N Main St Near Pitts,14.0,14.0,5,Red B,41.641902,-80.151157
+Crawford,101,Lincoln Ave and Kearney St,14.0,14.0,5,Red B,41.648876,-80.16084
+Crawford,102,Lincoln Ave and Race St,14.0,14.0,5,Red B,41.647351,-80.160312
+Crawford,21,Shady Acres Trailer Park,14.0,14.0,5,Green A,41.617058,-80.207233
+Crawford,99,Rogers Ferry Rd and Columbia Ave,14.0,14.0,5,Red B,41.652214,-80.163892
+Crawford,19,Vernon Village,14.0,14.0,5,Green A,41.621139,-80.210203
+Crawford,126,Morgan Village Dr,14.0,14.0,5,Blue A,41.629997,-80.135706
+Crawford,127,Alden St and Charlton St,14.0,14.0,5,Blue A,41.633452,-80.136927
+Crawford,128,Community Health Center,14.0,14.0,5,Blue A,41.634278,-80.140436
+Crawford,13,Conneaut Lake Rd At Winkler Dr,14.0,14.0,5,Green A,41.623246,-80.201377
+Crawford,131,Arch St and Clinton Ct,14.0,14.0,5,Blue A,41.635542,-80.146622
+Crawford,132,CHAPS,14.0,14.0,5,Blue A,41.636153,-80.149553
+Crawford,133,Arch St and Federal,14.0,14.0,5,Blue A,41.636601,-80.151778
+Crawford,122,Meadowland Dr and Neason St,14.0,14.0,5,Blue A,41.619906,-80.138297
+Crawford,121,Graff St and Talon St,14.0,14.0,5,Blue A,41.618669,-80.141006
+Crawford,15,Conneaut Lake Rd At Airport Rd,14.0,14.0,5,Green A,41.621703,-80.208561
+Crawford,16,Plaza Before Walmart,14.0,14.0,5,Green A,41.6217,-80.210958
+Crawford,14,Conneaut Lake Rd At Kings,14.0,14.0,5,Green A,41.622336,-80.205572
+Crawford,61,Golfview Manor at Yorktown Dr,13.0,13.0,5,Red A,41.669758,-80.141342
+Crawford,60,Golfview Manor,13.0,13.0,5,Red A,41.669609,-80.140188
+Crawford,158,Chestnut (Academy Theatre),13.0,13.0,5,Blue B,41.637997,-80.151993
+Crawford,155,YMCA/FCCA (Across the Street),13.0,13.0,5,Blue B,41.637336,-80.1488
+Crawford,62,Safari Bar,13.0,13.0,5,Red A,41.668097,-80.142983
+Crawford,63,Before Wesbury Turn,13.0,13.0,5,Red A,41.663872,-80.142725
+Crawford,64,Wesbury UM Community,13.0,13.0,5,Red A,41.663,-80.140666
+Crawford,156,Parkside Commons,13.0,13.0,5,Blue B,41.639222,-80.149369
+Crawford,65,Park Ave and Cole Dr,13.0,13.0,5,Red A,41.661992,-80.143164
+Crawford,67,Park Ave and Ben Avon St,13.0,13.0,5,Red A,41.653933,-80.146638
+Crawford,43,N Main St and North St,13.0,13.0,5,Red A,41.640767,-80.150017
+Crawford,154,Chestnut St and Orchard Pl (Juniper Vill,13.0,13.0,5,Blue B,41.636736,-80.145786
+Crawford,45,Randolph St and Highland,13.0,13.0,5,Red A,41.642662,-80.147678
+Crawford,151,North St and Dewey Alley,13.0,13.0,5,Blue B,41.638611,-80.139153
+Crawford,47,N Main and Henry St,13.0,13.0,5,Red A,41.646153,-80.147061
+Crawford,48,N Main St and E College Ave,13.0,13.0,5,Red A,41.648494,-80.145719
+Crawford,69,Park Ave and Prospect St,13.0,13.0,5,Red A,41.648824,-80.148673
+Crawford,153,Grove St and Walnut St,13.0,13.0,5,Blue B,41.637997,-80.143474
+Crawford,50,N Main St and Byllesby Ave,13.0,13.0,5,Red A,41.653536,-80.142803
+Crawford,51,N Main St and Hamilton Ave,13.0,13.0,5,Red A,41.654764,-80.142083
+Crawford,52,N Main St and Sunset Dr,13.0,13.0,5,Red A,41.656989,-80.140475
+Crawford,53,N Main St and Jackson Park Dr,13.0,13.0,5,Red A,41.659258,-80.138908
+Crawford,54,Near Bashore,13.0,13.0,5,Red A,41.664592,-80.136234
+Crawford,152,North St and Grove St,13.0,13.0,5,Blue B,41.639179,-80.141896
+Crawford,56,Turn onto Gasteiger,13.0,13.0,5,Red A,41.671539,-80.133972
+Crawford,57,Gasteiger Rd and Leberman Ave,13.0,13.0,5,Red A,41.671619,-80.13929
+Crawford,68,Allegheny College (Park Ave Side),13.0,13.0,5,Red A,41.650775,-80.147911
+Crawford,71,Park Ave and Locust St,13.0,13.0,5,Red A,41.64475,-80.150219
+Crawford,7,Park Avenue Plaza,13.0,13.0,5,Green B,41.622253,-80.161958
+Crawford,147,Meadville High School,13.0,13.0,5,Blue B,41.635592,-80.127869
+Crawford,135,YMCA/FCCA,13.0,13.0,5,Blue B,41.637286,-80.149032
+Crawford,136,Liberty St and E Center St,13.0,13.0,5,Blue B,41.638211,-80.147579
+Crawford,137,Liberty St and North St,13.0,13.0,5,Blue B,41.639758,-80.147028
+Crawford,139,Randolph St and Kennedy St,13.0,13.0,5,Blue B,41.642628,-80.144983
+Crawford,140,Randolph St and Stewart St,13.0,13.0,5,Blue B,41.642675,-80.143286
+Crawford,141,Randolph Ln and N Grant St,13.0,13.0,5,Blue B,41.642764,-80.140806
+Crawford,142,N Grant St and Washington St,13.0,13.0,5,Blue B,41.64094,-80.140744
+Crawford,144,Washington St and Hartman St,13.0,13.0,5,Blue B,41.638847,-80.134317
+Crawford,145,Hillcrest,13.0,13.0,5,Blue B,41.636839,-80.128253
+Crawford,313,Chestnut St and Federal St,13.0,13.0,5,Blue B,41.637965,-80.152342
+Crawford,70,Park Ave and Baldwin St,13.0,13.0,5,Red A,41.646758,-80.14945
+Crawford,146,Meadville Area Recreation Complex,13.0,13.0,5,Blue B,41.632617,-80.127625
+Crawford,148,North St At Track,13.0,13.0,5,Blue B,41.636742,-80.131382
+Crawford,328,Wesbury North Main Entrance,13.0,13.0,5,Red A,41.663735,-80.136631
+Crawford,149,North St and Hartman St,13.0,13.0,5,Blue B,41.637664,-80.134603
+Crawford,150,North St and Clark St,13.0,13.0,5,Blue B,41.638289,-80.1376
+Crawford,74,North St and Market St,13.0,13.0,5,Red A,41.641355,-80.152187
+Crawford,73,North St and Park Ave,13.0,13.0,5,Red A,41.641514,-80.151467
+Crawford,72,Park Ave and Randolph St,13.0,13.0,5,Red A,41.643106,-80.150858
+Crawford,59,Park Ave and Gasteiger Rd,13.0,13.0,5,Red A,41.670595,-80.143057
+Crawford,367,Post Office - Meadville,13.0,13.0,5,Green B,41.637132,-80.15504
+Crawford,58,Embassy of Park Ave,13.0,13.0,5,Red A,41.672536,-80.142311
+Crawford,181,Saegertown Library,10.0,10.0,5,Saegertown,41.720481,-80.148111
+Crawford,174,Fountain Park,10.0,10.0,5,Saegertown,41.695733,-80.118234
+Crawford,134,Crawford County Courthouse,8.2,13.0,5,Cochranton | Meadville Titusville | Saegertown,41.639295,-80.149394
+Crawford,189,Drake Mall,6.8,24.0,2,Meadville Titusville | Titusville Oil City,41.625837,-79.672455
+Crawford,138,Morris Road to Saegertown,5.0,5.0,5,Saegertown,41.689044,-80.125081
+Crawford,193,Northgate 2,5.0,5.0,5,Saegertown,41.651189,-80.113306
+Crawford,226,Woodcock Township Building,5.0,5.0,5,Saegertown,41.695017,-80.119069
+Crawford,177,Saegertown Plaza,5.0,5.0,5,Saegertown,41.715205,-80.146608
+Crawford,188,Park Ave and Center St,5.0,5.0,5,Saegertown,41.639161,-80.152197
+Crawford,228,Morris Road to Meadville,5.0,5.0,5,Saegertown,41.689025,-80.125256
+Crawford,185,Bethesda,5.0,5.0,5,Saegertown,41.684097,-80.127317
+Crawford,184,CC Care Center,5.0,5.0,5,Saegertown,41.704539,-80.125348
+Crawford,183,CC Corrections,5.0,5.0,5,Saegertown,41.707252,-80.12822
+Crawford,182,Floyd Alley,5.0,5.0,5,Saegertown,41.718492,-80.145269
+Crawford,180,Chuck-A-Lou,5.0,5.0,5,Saegertown,41.728774,-80.147316
+Crawford,179,Country Fair,5.0,5.0,5,Saegertown,41.720703,-80.148637
+Crawford,178,Alden Alley,5.0,5.0,5,Saegertown,41.717594,-80.147814
+Crawford,187,Leslie Rd and Rt 27,5.0,5.0,5,Saegertown,41.636545,-80.114724
+Crawford,186,Northgate Apartments,5.0,5.0,5,Saegertown,41.652264,-80.115094
+Crawford,176,American Legion,5.0,5.0,5,Saegertown,41.713756,-80.138331
+Crawford,225,Grant St and S St,5.0,5.0,5,Saegertown,41.715021,-80.145325
+Crawford,224,Ice Cream Cottage,5.0,5.0,5,Saegertown,41.699039,-80.114214
+Crawford,420,Brown Road - 408,4.0,10.0,2,Meadville Titusville,41.66458,-79.8182
+Crawford,190,Titusville Hospital,4.0,10.0,2,Meadville Titusville,41.633247,-79.680078
+Crawford,172,Evans Square,3.6,6.0,3,Conneaut Lake,41.604528,-80.307269
+Crawford,223,Meadville Public Library,3.2,8.0,2,Cochranton | Meadville Titusville,41.639619,-80.149736
+Crawford,307,N. Franklin and Adams,2.4,6.0,2,Cochranton,41.520569,-80.04855
+Crawford,230,Townville To Titusville,2.0,5.0,2,Meadville Titusville,41.678203,-79.880769
+Crawford,231,Main St At Hydetown To Titusville,2.0,5.0,2,Meadville Titusville,41.650169,-79.723569
+Crawford,191,Main Street (Hydetown),2.0,5.0,2,Meadville Titusville,41.650217,-79.723489
+Crawford,192,Townville,2.0,5.0,2,Meadville Titusville,41.678294,-79.880678
+Crawford,173,Firemans Beach,1.8,3.0,3,Conneaut Lake,41.603819,-80.302917
+Crawford,171,Zatsicks Golden Dawn,1.8,3.0,3,Conneaut Lake,41.601729,-80.306738
+Crawford,170,Conneaut Lake Library,1.8,3.0,3,Conneaut Lake,41.602675,-80.302978
+Crawford,169,Ice House Park,1.8,3.0,3,Conneaut Lake,41.603311,-80.299797
+Crawford,314,Iris Theatre,1.2,3.0,2,Cochranton,41.519333,-80.049922
+Crawford,305,Fairgrounds and River,1.2,3.0,2,Cochranton,41.521053,-80.051725
+Crawford,306,Cochranton Library,1.2,3.0,2,Cochranton,41.518217,-80.049333
+Crawford,308,Adams Place,1.2,3.0,2,Cochranton,41.526847,-80.054383
+Crawford,343,Maple Efficiencies,1.2,3.0,2,Cochranton,41.523,-80.04991
+Crawford,315,Chevy Chase Street,1.2,3.0,2,Cochranton,41.516422,-80.047606
+Crawford,24,The Movies at Meadville,0.0,0.0,0,,41.619444,-80.20375
+Crawford,309,Fairgrounds Gate One,0.0,0.0,0,,41.652217,-80.122744
+Crawford,404,North St at Burger King,0.0,0.0,0,,41.640968,-80.151122
+Crawford,405,Jefferson and Limber,0.0,0.0,0,,41.65235,-80.140285
+Crawford,411,N Main at Baldwin,0.0,0.0,0,,41.649626,-80.145241
+Crawford,412,N Main and Loomis,0.0,0.0,0,,41.646195,-80.147203
+Crawford,413,Brooks Hall,0.0,0.0,0,,41.64869,-80.148541
+Fayette,100,Transfer Center,54.0,54.0,5,Brownsville / Uniontown | Connellsville | Masontown / Fairchance | Pittsburgh Commuter | Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A | Uniontown B/ Nemacolin,39.910191,-79.757277
+Fayette,101,Uniontown Hub,51.0,51.0,5,Brownsville / Uniontown | Masontown / Fairchance | Pittsburgh Commuter | Uniontown A | Uniontown B/ Nemacolin,39.900333,-79.725385
+Fayette,110,Uniontown Hospital,30.0,30.0,5,Masontown / Fairchance | Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A | Uniontown B/ Nemacolin,39.901515,-79.741661
+Fayette,112,Uniontown Walmart / Fayette Crossing Pla,27.0,27.0,5,Brownsville / Uniontown | Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A | Uniontown B/ Nemacolin,39.914006,-79.755705
+Fayette,115,Gabe's Plaza,24.0,24.0,5,Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A,39.901193,-79.751401
+Fayette,111,Uniontown Mall,23.0,23.0,5,Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A,39.908685,-79.748154
+Fayette,205,Nemacolin Woodlands,18.0,18.0,5,Uniontown B/ Nemacolin,39.808466,-79.541266
+Fayette,162,Fayette St,16.0,16.0,5,Uniontown A | Uniontown B/ Nemacolin,39.896701,-79.720881
+Fayette,118,Target,16.0,16.0,5,Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A,39.907618,-79.758496
+Fayette,117,Lowe's,16.0,16.0,5,Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A,39.905579,-79.750896
+Fayette,116,Home Depot / TJ Maxx F116,16.0,16.0,5,Shuttle Uniontown Mall & Gabe's Plaza | Uniontown A,39.908364,-79.75315
+Fayette,114,Centerville Clinic,15.0,15.0,5,Shuttle Uniontown Mall & Gabe's Plaza,39.90239,-79.738261
+Fayette,113,Aldi,15.0,15.0,5,Shuttle Uniontown Mall & Gabe's Plaza,39.912758,-79.747215
+Fayette,254,Uniontown Shopping Center,14.0,14.0,5,Masontown / Fairchance | Uniontown A,39.883814,-79.733892
+Fayette,102,Transit Center,13.0,13.0,5,Brownsville / Uniontown | Connellsville | Pittsburgh Commuter | Uniontown A,39.960859,-79.652332
+Fayette,132,Cash Saver,11.0,11.0,5,Connellsville,40.022083,-79.595454
+Fayette,255,University Commons,10.0,10.0,5,Connellsville,39.936298,-79.660778
+Fayette,139,Connellsville St,10.0,10.0,5,Connellsville | Uniontown A,39.901419,-79.703964
+Fayette,217,Penn State University,9.0,9.0,5,Connellsville,39.946992,-79.656665
+Fayette,204,Nelson Rd,9.0,9.0,5,Uniontown B/ Nemacolin,39.814989,-79.581212
+Fayette,142,Connellsville Walmart,9.0,9.0,5,Connellsville,40.003956,-79.606922
+Fayette,134,Chalk Hill Market,9.0,9.0,5,Uniontown B/ Nemacolin,39.844627,-79.620649
+Fayette,133,Chalk Hill (Subway),9.0,9.0,5,Uniontown B/ Nemacolin,39.844394,-79.619739
+Fayette,182,The Casino at Nemacolin,9.0,9.0,5,Uniontown B/ Nemacolin,39.795652,-79.539104
+Fayette,103,Uniontown Hub,9.0,9.0,5,Connellsville,39.900573,-79.725301
+Fayette,261,YMCA,8.0,8.0,5,Uniontown A,39.895862,-79.740711
+Fayette,222,Rite Aid Brownsville,8.0,8.0,5,Brownsville / Uniontown,40.007223,-79.866669
+Fayette,190,Martin's Plaza,8.0,8.0,5,Connellsville,40.019797,-79.602293
+Fayette,194,Meadow Heights,8.0,8.0,5,Uniontown A,39.907852,-79.725022
+Fayette,198,Mt. Vernon Towers,8.0,8.0,5,Uniontown A,39.900384,-79.731971
+Fayette,199,Mt. Vernon Towers,8.0,8.0,5,Uniontown A,39.900342,-79.731908
+Fayette,144,Coolspring St,8.0,8.0,5,Uniontown A,39.898092,-79.711446
+Fayette,165,Gallatin Ave / Maple Garden Apts,8.0,8.0,5,Uniontown A,39.904684,-79.723063
+Fayette,219,Poplar Ln Court,8.0,8.0,5,Uniontown A,39.910934,-79.752066
+Fayette,122,Big Lots,8.0,8.0,5,Uniontown A,39.905528,-79.752079
+Fayette,175,Hopwood Fire Station,8.0,8.0,5,Uniontown B/ Nemacolin,39.873661,-79.699353
+Fayette,247,Dollar Tree,8.0,8.0,5,Brownsville / Uniontown,40.012324,-79.864487
+Fayette,249,Thomas St,8.0,8.0,5,Uniontown A,39.89978,-79.712237
+Fayette,250,Tuskegee Terrace / Bradbury St,8.0,8.0,5,Uniontown A,39.892531,-79.71635
+Fayette,135,Cherry Tree Ln,8.0,8.0,5,Masontown / Fairchance | Uniontown A,39.900075,-79.756505
+Fayette,174,Hopwood,8.0,8.0,5,Uniontown B/ Nemacolin,39.877564,-79.702072
+Fayette,169,Heritage Apartments,8.0,8.0,5,Uniontown A,39.901647,-79.726426
+Fayette,188,Market Street / Union Station,8.0,8.0,5,Brownsville / Uniontown,40.022458,-79.885988
+Fayette,184,Laurel Mall,7.0,7.0,5,Connellsville,39.959964,-79.648063
+Fayette,218,Pershing Court / Dunlap St,6.0,6.0,5,Uniontown A,39.894721,-79.712522
+Fayette,233,Searight Ave / E Main St,6.0,6.0,5,Uniontown A,39.895607,-79.715047
+Fayette,244,Star Junction McDonald's,6.0,6.0,5,Pittsburgh Commuter,40.06306,-79.765565
+Fayette,253,Uniontown Senior Ctr,6.0,6.0,5,Uniontown A,39.905592,-79.725622
+Fayette,257,Walnut Hill Shoppes,6.0,6.0,5,Uniontown A,39.881819,-79.737922
+Fayette,168,Health First Medical Center,6.0,6.0,5,Connellsville,39.967041,-79.647142
+Fayette,130,Career Link / Headstart / PIC,6.0,6.0,5,Connellsville,39.920252,-79.673925
+Fayette,137,Children and Youth Services,6.0,6.0,5,Uniontown A,39.910907,-79.750737
+Fayette,136,Chez Joey Apartments,6.0,6.0,5,Uniontown A,39.900677,-79.697759
+Fayette,159,Chestnut Ridge,6.0,6.0,5,Uniontown A,39.911143,-79.749512
+Fayette,248,Success Dr,5.0,5.0,5,Uniontown B/ Nemacolin,39.798802,-79.547573
+Fayette,131,Carnegie Library,5.0,5.0,5,Connellsville,40.015939,-79.588888
+Fayette,177,Hyndman St,5.0,5.0,5,Connellsville,39.99718,-79.590281
+Fayette,138,Connellsville Municipal,5.0,5.0,5,Connellsville,40.017942,-79.591501
+Fayette,140,Connellsville St,5.0,5.0,5,Connellsville,39.899375,-79.713852
+Fayette,228,Rt 51 Park & Ride,5.0,5.0,5,Pittsburgh Commuter,39.918863,-79.725887
+Fayette,229,S Arch St,5.0,5.0,5,Connellsville,40.015916,-79.591009
+Fayette,230,S Pittsburgh St,5.0,5.0,5,Connellsville,40.005616,-79.588774
+Fayette,209,North Manor,4.0,4.0,5,Connellsville,40.026536,-79.591254
+Fayette,203,N Water St,4.0,4.0,5,Masontown / Fairchance,39.843409,-79.897126
+Fayette,146,Crawford Ave,4.0,4.0,5,Brownsville / Uniontown,40.012814,-79.902894
+Fayette,202,N Pittsburgh St,4.0,4.0,5,Connellsville,40.022386,-79.590208
+Fayette,243,South Hills Ter,4.0,4.0,5,Brownsville / Uniontown,40.012522,-79.89875
+Fayette,197,Morgantown St,4.0,4.0,5,Masontown / Fairchance,39.871119,-79.74179
+Fayette,234,Second St,4.0,4.0,5,Brownsville / Uniontown,40.019431,-79.894996
+Fayette,207,New Salem Rd / Mill Street,4.0,4.0,5,Brownsville / Uniontown,39.925054,-79.837087
+Fayette,206,New Salem Rd / Mill Street,4.0,4.0,5,Brownsville / Uniontown,39.925061,-79.837259
+Fayette,208,Nickman's Plaza,4.0,4.0,5,Connellsville,39.923176,-79.675552
+Fayette,123,Broadway St,4.0,4.0,5,Brownsville / Uniontown,40.016095,-79.876542
+Fayette,213,Pechin Rd (enter Dunbar),4.0,4.0,5,Connellsville,39.967386,-79.624932
+Fayette,214,Pechin Rd (exit Dunbar),4.0,4.0,5,Connellsville,39.967459,-79.624954
+Fayette,226,Riverview Apts,4.0,4.0,5,Connellsville,40.019709,-79.59124
+Fayette,225,River Ave,4.0,4.0,5,Masontown / Fairchance,39.848399,-79.914491
+Fayette,119,16th St,4.0,4.0,5,Brownsville / Uniontown,40.019426,-79.905613
+Fayette,223,Rite Aid Connellsville,4.0,4.0,5,Connellsville,40.023828,-79.594836
+Fayette,220,Republic,4.0,4.0,5,Brownsville / Uniontown,39.965885,-79.877317
+Fayette,126,Buffington,4.0,4.0,5,Brownsville / Uniontown,39.930399,-79.843511
+Fayette,192,Masontown City Hall,4.0,4.0,5,Masontown / Fairchance,39.846759,-79.899198
+Fayette,156,Fairbank,4.0,4.0,5,Brownsville / Uniontown,39.939281,-79.848934
+Fayette,176,Hunters Ridge,4.0,4.0,5,Brownsville / Uniontown,39.999987,-79.880179
+Fayette,163,Fayette Street Connellsville,4.0,4.0,5,Connellsville,40.021356,-79.589141
+Fayette,164,Fort Mason Village,4.0,4.0,5,Masontown / Fairchance,39.84974,-79.89706
+Fayette,259,Woodward Ave,4.0,4.0,5,Brownsville / Uniontown,40.012772,-79.896932
+Fayette,258,Water St,4.0,4.0,5,Brownsville / Uniontown,40.020502,-79.894331
+Fayette,158,Fayette Avenue,4.0,4.0,5,Brownsville / Uniontown,40.010651,-79.901388
+Fayette,170,High St,4.0,4.0,5,Brownsville / Uniontown,40.018926,-79.891626
+Fayette,171,Highlands Hospital,4.0,4.0,5,Connellsville,40.023358,-79.586449
+Fayette,172,Hiller Ave,4.0,4.0,5,Brownsville / Uniontown,40.009729,-79.904278
+Fayette,129,Cardale,4.0,4.0,5,Brownsville / Uniontown,39.957799,-79.869935
+Fayette,256,Village of Searights,4.0,4.0,5,Brownsville / Uniontown,39.946319,-79.814543
+Fayette,141,Connellsville Towers,4.0,4.0,5,Connellsville,40.020619,-79.588635
+Fayette,221,Republic,4.0,4.0,5,Brownsville / Uniontown,39.961503,-79.87739
+Fayette,178,Iron Bridge Apts,4.0,4.0,5,Brownsville / Uniontown,40.021003,-79.888756
+Fayette,179,Iron Bridge Apts,4.0,4.0,5,Brownsville / Uniontown,40.020959,-79.888699
+Fayette,128,Cardale,4.0,4.0,5,Brownsville / Uniontown,39.957734,-79.869948
+Fayette,127,Buffington,4.0,4.0,5,Brownsville / Uniontown,39.930358,-79.843364
+Fayette,155,Fairbank,4.0,4.0,5,Brownsville / Uniontown,39.939352,-79.848989
+Fayette,152,Dunbar (exit Woodvale St),4.0,4.0,5,Connellsville,39.974021,-79.617109
+Fayette,151,Dunbar (enter Woodvale St),4.0,4.0,5,Connellsville,39.973983,-79.617428
+Fayette,189,Market Street / Union Station,4.0,4.0,5,Brownsville / Uniontown,40.022397,-79.886022
+Fayette,237,Sheldon Ave,3.0,3.0,5,Masontown / Fairchance,39.824807,-79.754321
+Fayette,242,Smithfield VFD,3.0,3.0,5,Masontown / Fairchance,39.801599,-79.810837
+Fayette,251,Uniontown High School,3.0,3.0,5,Uniontown B/ Nemacolin,39.896447,-79.720186
+Fayette,260,Wynnwood Commons,3.0,3.0,5,Masontown / Fairchance,39.821334,-79.753824
+Fayette,224,Rite Aid Connellsville Street,3.0,3.0,5,Uniontown B/ Nemacolin,39.90072,-79.707062
+Fayette,245,Stewart Ave,3.0,3.0,5,Uniontown B/ Nemacolin,39.898449,-79.717045
+Fayette,161,Fayette Industrial Park,3.0,3.0,5,Masontown / Fairchance,39.814044,-79.77227
+Fayette,124,Brodak's Shopper's Value,3.0,3.0,5,Masontown / Fairchance,39.866498,-79.893824
+Fayette,200,N Main St,3.0,3.0,5,Masontown / Fairchance,39.821251,-79.749915
+Fayette,167,Harris Garden Apts,3.0,3.0,5,Uniontown B/ Nemacolin,39.914977,-79.702135
+Fayette,173,Holiday Mobile Park,3.0,3.0,5,Uniontown B/ Nemacolin,39.928045,-79.720225
+Fayette,157,Family Dollar,3.0,3.0,5,Uniontown B/ Nemacolin,39.909449,-79.720532
+Fayette,181,Kyle Ave,3.0,3.0,5,Masontown / Fairchance,39.822038,-79.758931
+Fayette,185,Lebanon Ave,3.0,3.0,5,Masontown / Fairchance,39.89365,-79.737603
+Fayette,150,Dry Knob Hill,3.0,3.0,5,Masontown / Fairchance,39.821527,-79.768857
+Fayette,193,McClellandtown Rd,3.0,3.0,5,Masontown / Fairchance,39.892921,-79.826177
+Fayette,147,Dairy Queen,3.0,3.0,5,Uniontown B/ Nemacolin,39.901773,-79.701971
+Fayette,149,Dollar General Uniontown,3.0,3.0,5,Uniontown B/ Nemacolin,39.899727,-79.711701
+Fayette,212,Ollie's Plaza,3.0,3.0,5,Uniontown B/ Nemacolin,39.924926,-79.72869
+Fayette,121,Big 6 Rd,3.0,3.0,5,Masontown / Fairchance,39.819819,-79.780403
+Fayette,210,Oliver Post Office/Oliver Rd,3.0,3.0,5,Uniontown B/ Nemacolin,39.919786,-79.717432
+Fayette,216,Penn St Parking Garage,3.0,3.0,5,Uniontown B/ Nemacolin,39.902289,-79.725465
+Fayette,211,Oliver Square,3.0,3.0,5,Uniontown B/ Nemacolin,39.926827,-79.725822
+Fayette,215,Penn DOT License Center,3.0,3.0,5,Uniontown B/ Nemacolin,39.927533,-79.695909
+Fayette,160,Fayette County Blind Assn.,2.0,2.0,5,Uniontown B/ Nemacolin,39.901625,-79.734017
+Fayette,195,Meridian Point,2.0,2.0,5,Uniontown B/ Nemacolin,39.924283,-79.731614
+Fayette,143,Continental 3 & 2,2.0,2.0,5,Masontown / Fairchance,39.878373,-79.766477
+Fayette,246,Strickland Estates,2.0,2.0,5,Masontown / Fairchance,39.852652,-79.824039
+Fayette,120,Amend Rd,2.0,2.0,5,Masontown / Fairchance,39.876,-79.797926
+Fayette,166,Giant Eagle,2.0,2.0,5,Uniontown B/ Nemacolin,39.923174,-79.728371
+Fayette,236,Sheetz,1.0,1.0,5,Connellsville,40.016284,-79.600318
+Fayette,191,Masontown City Hall,1.0,1.0,5,Masontown / Fairchance,39.846868,-79.899217
+Fayette,252,Uniontown Mall / Teletech,1.0,1.0,5,Uniontown A,39.906118,-79.748625
+Fayette,109,Uniontown Mall,1.0,1.0,5,Brownsville / Uniontown,39.908797,-79.748063
+Fayette,183,Lafayette Mnr / Beechwood Crt,0.0,0.0,0,,39.911869,-79.750804
+Fayette,180,Jefferson St / St. John Church,0.0,0.0,0,,39.898582,-79.721081
+Fayette,201,N Mt. Vernon / St. Mary's Church,0.0,0.0,0,,39.903185,-79.729519
+Fayette,231,S. Mt. Vernon Ave,0.0,0.0,0,,39.897275,-79.736171
+Fayette,235,Shady Ln,0.0,0.0,0,,39.89832,-79.720028
+Fayette,196,Mill St / Saint Theresa Church,0.0,0.0,0,,39.898196,-79.730623
+Cameron,2122,4th and Spruce,8.4,10.0,5,Emporium Express | Friday Shopping Trip,41.51187,-78.231644
+Cameron,2113,RITE AID EMPORIUM,8.0,8.0,5,Emporium Express,41.509116,-78.224162
+Cameron,1480,ROUTE 120 & BROAD,6.0,6.0,5,Emporium Express,41.51155,-78.23749
+Cameron,2116,ROUTE 120 & ROUTE 46,4.0,4.0,5,Emporium Express,41.511142,-78.245384
+Cameron,2028,MAPLE ST APT,0.4,2.0,1,Friday Shopping Trip,41.512503,-78.239382
+Cameron,2029,EMPORIUM ARMS,0.4,2.0,1,Friday Shopping Trip,41.511133,-78.244817

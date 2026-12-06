@@ -1,0 +1,26 @@
+name,kind,lon,lat,county,boxes
+Saint Brigid,place_of_worship,-80.14876534701986,41.636303999999996,Crawford,1252
+Tryonville United Methodist Church,place_of_worship,-79.79031799490562,41.70150045,Crawford,166
+North Shenango Church,place_of_worship,-80.4565527,41.6025958,Crawford,235
+Christian and Missionary Alliance Church,place_of_worship,-80.05452855502844,41.8027194,Crawford,299
+Conneautville Post Office,post_office,-80.3697557,41.7591168,Crawford,174
+McDaniel Church,place_of_worship,-79.9831132,41.5664433,Crawford,230
+First Presbyterian Church,place_of_worship,-79.6729405010992,41.6293511,Crawford,330
+Fallowfield Church,place_of_worship,-80.3103427,41.514220200000004,Crawford,180
+Mount Pleasant Church,place_of_worship,-79.79263176847118,41.834494,Crawford,118
+Springboro Volunteer Fire Department,fire_station,-80.37107275606952,41.80630755,Crawford,98
+South Shenango Church,place_of_worship,-80.4284015,41.5403315,Crawford,93
+Laurel Hill Church,place_of_worship,-79.7000405,39.9761867,Fayette,235
+Masontown Library,library,-79.8996843,39.846189,Fayette,320
+Little Redstone Presbyterian Church,place_of_worship,-79.83476710000001,40.061185,Fayette,328
+place_of_worship,place_of_worship,-79.43840599244913,40.07018185,Fayette,311
+Uniontown City Hall,townhall,-79.72389681981784,39.90211345,Fayette,1279
+Sansom Chapel,place_of_worship,-79.53101310000001,39.7896183,Fayette,147
+First Baptist Church,place_of_worship,-79.5886783851791,40.0153829,Fayette,996
+Brownsville Free Public Library,library,-79.8892143,40.020973500000004,Fayette,477
+Mount Moriah Church,place_of_worship,-79.81247730000001,39.803612,Fayette,456
+Ohiopyle Methodist Church,place_of_worship,-79.49244416804399,39.8695896,Fayette,94
+Connellsville Street Church of Christ,place_of_worship,-79.6984537685395,39.903672,Fayette,362
+Perryopolis VFD,fire_station,-79.7504261,40.0852256,Fayette,224
+Cameron County Recreation Center,community_centre,-78.2353272075619,41.51114795,Cameron,198
+"Sinnemahoning, PA Post Office",post_office,-78.09401340000001,41.318144000000004,Cameron,13

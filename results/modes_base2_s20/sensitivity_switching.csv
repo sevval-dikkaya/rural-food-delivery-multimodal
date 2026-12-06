@@ -1,0 +1,25 @@
+grid,unit,county,direction,base_option,holds_through,switch_at,new_option,drone_limit_at,drone_limit_option
+Drone capital cost per flight hour (price ÷ lifetime),× base,Crawford,down,Van + drones · HIGH only,0.25,,,,
+Drone capital cost per flight hour (price ÷ lifetime),× base,Crawford,up,Van + drones · HIGH only,,2.05,Drone from hub HIGH + Van + drones LOW,3.56,Bus + robots + Van
+Drone capital cost per flight hour (price ÷ lifetime),× base,Fayette,down,Van + drones · HIGH only,0.25,,,,
+Drone capital cost per flight hour (price ÷ lifetime),× base,Fayette,up,Van + drones · HIGH only,,3.17,Drone from hub LOW + Van,3.75,Van with driver only
+Drone capital cost per flight hour (price ÷ lifetime),× base,Cameron,down,Van + drones · LOW only,0.25,,,,
+Drone capital cost per flight hour (price ÷ lifetime),× base,Cameron,up,Van + drones · LOW only,,1.06,Van with driver only,1.06,Van with driver only
+Time per drone drop,min,Crawford,down,Van + drones · HIGH only,0.25,,,,
+Time per drone drop,min,Crawford,up,Van + drones · HIGH only,,0.8,Drone from hub LOW + Van + drones LOW,,
+Time per drone drop,min,Fayette,down,Van + drones · HIGH only,0.25,,,,
+Time per drone drop,min,Fayette,up,Van + drones · HIGH only,,1.17,Drone from hub LOW + Van,,
+Time per drone drop,min,Cameron,down,Van + drones · LOW only,0.25,,,,
+Time per drone drop,min,Cameron,up,Van + drones · LOW only,,0.77,Van with driver only,0.77,Van with driver only
+Driver wage,× base,Crawford,down,Van + drones · HIGH only,0.5,,,,
+Driver wage,× base,Crawford,up,Van + drones · HIGH only,3.0,,,,
+Driver wage,× base,Fayette,down,Van + drones · HIGH only,0.5,,,,
+Driver wage,× base,Fayette,up,Van + drones · HIGH only,3.0,,,,
+Driver wage,× base,Cameron,down,Van + drones · LOW only,0.5,,,,
+Driver wage,× base,Cameron,up,Van + drones · LOW only,,1.82,Van with driver only,1.82,Van with driver only
+Remote operator / supervisor wage,× base,Crawford,down,Van + drones · HIGH only,,0.56,Drone from hub HIGH + Van + drones LOW,,
+Remote operator / supervisor wage,× base,Crawford,up,Van + drones · HIGH only,3.0,,,,
+Remote operator / supervisor wage,× base,Fayette,down,Van + drones · HIGH only,0.25,,,,
+Remote operator / supervisor wage,× base,Fayette,up,Van + drones · HIGH only,3.0,,,,
+Remote operator / supervisor wage,× base,Cameron,down,Van + drones · LOW only,0.25,,,,
+Remote operator / supervisor wage,× base,Cameron,up,Van + drones · LOW only,3.0,,,,

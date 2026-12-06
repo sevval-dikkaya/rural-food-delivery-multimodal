@@ -1,0 +1,4 @@
+county,mode,variant,staffing,robot_radius_mi,pool,trips_in_window,stops_reached,stations,reachable,reachable_pct,covered,coverage_pct,trips_used,vehicles,operators,served_per_vehicle_day,pod_trips,robot_mi_per_delivery,cost_per_delivery,cost_fee,cost_robot,cost_labor,total_cost_day,co2_kg_day,g_co2_per_delivery,fee_revenue_day,veh_mi_per_delivery,veh_min_per_delivery
+Crawford,Bus + robots,Pod,1 remote : 20 pods,5.0,3384,89,167,9,1493,44.1,1052,31.1,54,13,1,80.9,266,1.15,1.58,0.5,0.55,0.54,1666.0,95.6,91.0,526.0,1.149,4.76
+Fayette,Bus + robots,Pod,1 remote : 20 pods,5.0,5518,50,97,11,4400,79.7,640,11.6,32,13,1,49.2,162,1.07,1.91,0.5,0.53,0.88,1222.0,54.0,84.0,320.0,1.067,4.56
+Cameron,Bus + robots,Pod,1 remote : 20 pods,5.0,222,7,3,2,177,79.7,132,59.5,7,2,1,66.0,33,0.65,5.21,0.5,0.43,4.28,687.0,6.8,51.0,66.0,0.651,3.56

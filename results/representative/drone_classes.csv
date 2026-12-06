@@ -1,0 +1,4 @@
+drone_class,label,w_max_lb,boxes_per_flight,R_spec_mi,radius_mi,v_mph,B_wh,P_drone,wh_per_mi,source,price_note
+LOW,Wing 8000-A type,5.0,1,12.0,6.0,59,610.0,7500,50.8,"5 lb, 59 mph [F]; 12 mi round trip [M]; battery from similar drones (54 Wh/kg x 11.3 kg)","Wing price not public; proxy = Matternet M2 suggested retail $7,500 (E4C 2024) [estimate]"
+MID,Matternet M3 type,11.0,2,19.9,9.9,45,1050.0,29000,52.8,"5 kg (11 lb), 72 km/h, 32 km max range [S]; battery from similar drones (50 Wh/kg x 21 kg)","M3 price not public; proxy = A2Z RDSX Pelican, same 5 kg class, from $29,000 (2024) [list price]; M2 $7,500 as low bound"
+HIGH,DJI FlyCart 30 type,66.1,13,9.9,5.0,34,3968.8,25278,399.2,"30 kg, 16 km at 30 kg, 15 m/s, 2 x 1,984 Wh [S]","FlyCart 30 $20,889 (Global Drone HQ 2026) + winch kit $4,389 [retailer prices]; price includes the two flight batteries; battery replacement not costed"

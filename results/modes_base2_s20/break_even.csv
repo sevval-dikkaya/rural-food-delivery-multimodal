@@ -1,0 +1,19 @@
+county,mode,variant,cost_per_delivery,van_cost,cost_without_fee,break_even_fee,break_even_drones_per_operator,never,never_reason
+Crawford,Bus + drones,LOW,1.69,2.21,1.19,1.02,,,
+Crawford,Bus + drones,MID,2.31,2.21,1.81,0.4,,,
+Fayette,Bus + drones,LOW,4.81,1.78,4.31,-2.53,,,
+Fayette,Bus + drones,MID,4.73,1.78,4.23,-2.45,,,
+Cameron,Bus + drones,LOW,85.06,2.86,84.56,-81.7,,,
+Cameron,Bus + drones,MID,42.95,2.86,42.45,-39.59,,,
+Crawford,Bus + robots,Pod,1.58,2.21,1.08,1.13,,,
+Fayette,Bus + robots,Pod,1.91,1.78,1.41,0.37,,,
+Cameron,Bus + robots,Pod,5.21,2.86,4.71,-1.85,,,
+Crawford,Drone from hub,LOW,0.85,2.21,,,3.0,False,
+Crawford,Drone from hub,MID,1.85,2.21,,,7.0,False,
+Crawford,Drone from hub,HIGH,0.86,2.21,,,1.0,False,
+Fayette,Drone from hub,LOW,0.65,1.78,,,4.0,False,
+Fayette,Drone from hub,MID,2.0,1.78,,,,True,operator
+Fayette,Drone from hub,HIGH,0.64,1.78,,,1.0,False,
+Cameron,Drone from hub,LOW,3.22,2.86,,,,True,operator
+Cameron,Drone from hub,MID,3.52,2.86,,,,True,operator
+Cameron,Drone from hub,HIGH,3.46,2.86,,,,True,operator

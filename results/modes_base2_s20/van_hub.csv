@@ -1,0 +1,4 @@
+county,mode,variant,staffing,pool,sites_open,covered,coverage_pct,zero_vehicle_reach_pct,vehicle_reach_pct,vehicles,operators,served_per_vehicle_day,loops_per_van,van_mi_per_delivery,household_mi_to_pickup,cost_per_delivery,cost_van,cost_labor,total_cost_day,co2_kg_day,g_co2_per_delivery,veh_mi_per_delivery,veh_min_per_delivery
+Crawford,Van + Parcel Hub,Van,driver + volunteers,3384,11,3176.0,93.8,44.968,99.6,3,3,1058.3,1.7,0.074,3.95,0.54,0.07,0.47,1707.0,142.8,45.0,0.074,0.81
+Fayette,Van + Parcel Hub,Van,driver + volunteers,5518,12,5228.0,94.7,44.081,99.8,5,5,1045.8,1.8,0.052,3.16,0.53,0.06,0.47,2785.0,164.6,31.0,0.052,0.76
+Cameron,Van + Parcel Hub,Van,driver + volunteers,222,2,211.0,95.2,65.786,98.6,1,1,211.0,1.0,0.2,2.22,2.48,0.13,2.35,522.0,25.7,122.0,0.2,0.98

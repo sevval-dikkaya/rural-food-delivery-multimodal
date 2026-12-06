@@ -1,5 +1,5 @@
-# Public repository: the final analysis (Base2 v2) and the map creation code only.
-# Everything else in the project folder (data, results, figures, maps, documents) stays local.
+# Public repository: the final analysis (Base2 v2) and the map creation code, with their outputs.
+# Everything else in the project folder (raw data, other results and figures, documents) stays local.
 /*
 !/.gitignore
 !/README.md
@@ -24,12 +24,31 @@
 !/analysis/25_same_coverage_scenario.py
 !/analysis/26_pickup_hybrid.py
 !/analysis/27_cost_sensitivity.py
-# hand-made input of step 07 (drone prices with sources)
 !/results/
 /results/*
 !/results/representative/
 /results/representative/*
+# hand-made input of step 07 (drone prices with sources)
 !/results/representative/prices.json
+# outputs of the published scripts (final run)
+!/results/representative/drone_classes.csv
+!/results/representative/model_meta.json
+!/results/gis_summary.json
+!/results/gis_validation.csv
+!/results/modes_base2_s20/
+/results/modes_base2_s20/sensitivity_parts/
+/results/modes_base2_s20/pickup_parts/
+!/data/
+/data/*
+!/data/processed/
+/data/processed/*
+!/data/processed/gis/
+!/maps/
+!/figures/
+/figures/*
+!/figures/base2_s20/
+# drawn by step 21, which is not published
+/figures/base2_s20/fig16_*
 __pycache__/
 *.pyc
 .DS_Store

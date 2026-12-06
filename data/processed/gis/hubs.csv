@@ -1,0 +1,7 @@
+county,kind,name,stop_id,weekday_trips_avg,lat,lon
+Crawford,hub (busiest daily bus stop location within 2 mi of the centre of households),Downtown Mall,1,101.0,41.639353,-80.154939
+Crawford,centre of households (weighted geometric median),,,,41.646096,-80.142777
+Fayette,hub (busiest daily bus stop location within 2 mi of the centre of households),Uniontown Hub,101,60.0,39.900333,-79.725385
+Fayette,centre of households (weighted geometric median),,,,39.927196,-79.718981
+Cameron,hub (busiest daily bus stop location within 2 mi of the centre of households),4th and Spruce,2122,8.4,41.51187,-78.231644
+Cameron,centre of households (weighted geometric median),,,,41.511746,-78.238143

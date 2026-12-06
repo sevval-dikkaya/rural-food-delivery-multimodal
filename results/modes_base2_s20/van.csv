@@ -1,0 +1,7 @@
+county,mode,variant,staffing,pool,covered,coverage_pct,vehicles,operators,served_per_vehicle_day,mean_tour_mi,mean_tour_h,mi_per_delivery,cost_per_delivery,cost_capital,cost_labor,cost_fuel,total_cost_day,co2_kg_day,g_co2_per_delivery,veh_mi_per_delivery,veh_min_per_delivery
+Crawford,Van (baseline),"Van, gas (Ford Transit-250)",driver,3384,3384,100.0,12,12,282.0,213.8,15.03,0.76,2.21,0.25,1.76,0.21,7483.0,1561.9,462.0,0.758,3.2
+Crawford,Van (baseline),"Van, gas (Ford Transit-250)",autonomous,3384,3384,100.0,12,1,282.0,213.8,15.03,0.76,0.7,0.33,0.17,0.21,2379.0,1561.9,462.0,0.758,3.2
+Fayette,Van (baseline),"Van, gas (Ford Transit-250)",driver,5518,5518,100.0,16,16,344.9,182.3,15.6,0.53,1.78,0.2,1.44,0.14,9811.0,1775.6,322.0,0.529,2.71
+Fayette,Van (baseline),"Van, gas (Ford Transit-250)",autonomous,5518,5518,100.0,16,1,344.9,182.3,15.6,0.53,0.51,0.27,0.1,0.14,2832.0,1775.6,322.0,0.529,2.71
+Cameron,Van (baseline),"Van, gas (Ford Transit-250)",driver,222,222,100.0,1,1,222.0,255.5,13.82,1.15,2.86,0.32,2.23,0.32,636.0,155.5,701.0,1.151,3.74
+Cameron,Van (baseline),"Van, gas (Ford Transit-250)",autonomous,222,222,100.0,1,1,222.0,255.5,13.82,1.15,3.27,0.41,2.55,0.32,727.0,155.5,701.0,1.151,3.74

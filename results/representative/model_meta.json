@@ -1,0 +1,13 @@
+{
+  "params": {
+    "W": 5.0,
+    "T_day": 16.0,
+    "t_d": 2.0,
+    "t_turn": 2.0,
+    "c_op": 35.32,
+    "H_life": 2000.0,
+    "c_e": 0.1419,
+    "g_grid": 293.0
+  },
+  "c_op_note": "Excel remote supervisor $24.19/h x benefits 1.46"
+}

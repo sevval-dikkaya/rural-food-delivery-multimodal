@@ -1,0 +1,404 @@
+{
+ "params": {
+  "seed": 12645,
+  "share": 0.1,
+  "ref_week": [
+   "20261207",
+   "20261208",
+   "20261209",
+   "20261210",
+   "20261211"
+  ],
+  "excluded_building_types": [
+   "Institutional Dormitory",
+   "Nursing Home",
+   "Temporary Lodging"
+  ],
+  "ms_footprint_area_m2": [
+   75,
+   450
+  ],
+  "hub_radius_mi": 2.0,
+  "distances": "miles; straight line unless the name says road"
+ },
+ "counties": {
+  "Crawford": {
+   "fips": "42039",
+   "acs_occupied_households": 33838,
+   "houses_placed": 3384,
+   "blocks_with_houses": 2091,
+   "blocks_total": 4188,
+   "location_source": {
+    "fema_residential": 3273,
+    "ms_footprint": 62,
+    "large_building_repeat": 27,
+    "road_point": 14,
+    "fema_multifamily_repeat": 8
+   },
+   "share_on_fema_residential_building": 0.9696,
+   "share_on_any_building_footprint": 0.9959,
+   "fema_residential_candidates": 35091,
+   "bg_share_correlation": 0.9997,
+   "bg_share_max_abs_diff_pct_points": 0.027,
+   "bus_stops_in_county": 201,
+   "bus_stops_any_weekday_service": 194,
+   "bus_stops_daily_service": 174,
+   "bus_stops_by_service_days": {
+    "0": 7,
+    "2": 15,
+    "3": 5,
+    "5": 174
+   },
+   "hub": {
+    "rule": "busiest daily bus stop location within 2 mi of the centre of households",
+    "stop_name": "Downtown Mall",
+    "stop_id": "1",
+    "weekday_trips_avg": 101.0,
+    "routes": "Blue A | Blue B | Cochranton | Conneaut Lake | Green A | Green B | Meadville Titusville | Red A | Red B | Saegertown",
+    "dist_from_centre_mi": 0.78,
+    "dist_house_to_hub_mi": {
+     "mean": 10.74,
+     "p25": 3.29,
+     "median": 9.66,
+     "p75": 16.3,
+     "p90": 24.39,
+     "max": 30.66
+    },
+    "share_within_mi_of_hub": {
+     "2": 0.172,
+     "5": 0.309,
+     "10": 0.518,
+     "15": 0.715,
+     "20": 0.837
+    },
+    "road_dist_house_to_hub_mi": {
+     "mean": 12.1,
+     "p25": 3.92,
+     "median": 10.88,
+     "p75": 18.72,
+     "p90": 27.42,
+     "max": 33.0
+    },
+    "share_within_road_mi_of_hub": {
+     "2": 0.149,
+     "5": 0.293,
+     "10": 0.463,
+     "15": 0.65,
+     "20": 0.792
+    },
+    "road_to_straight_ratio": 1.127,
+    "house_to_road_offset_mi": {
+     "median": 0.018,
+     "max": 0.41
+    },
+    "road_network_miles": 2823.1,
+    "share_of_network_connected_to_hub": 0.9995
+   },
+   "dist_house_to_centre_mi_mean": 10.67,
+   "dist_house_to_nearest_stop_any_weekday_mi": {
+    "mean": 3.7,
+    "p25": 0.32,
+    "median": 2.12,
+    "p75": 6.58,
+    "p90": 9.81,
+    "max": 19.99
+   },
+   "dist_house_to_nearest_daily_stop_mi": {
+    "mean": 8.16,
+    "p25": 0.77,
+    "median": 6.44,
+    "p75": 13.07,
+    "p90": 22.15,
+    "max": 27.13
+   },
+   "share_within_mi_of_stop_any_weekday": {
+    "0.25": 0.217,
+    "0.5": 0.31,
+    "1": 0.389,
+    "2": 0.491,
+    "5": 0.671,
+    "10": 0.911
+   },
+   "share_within_mi_of_daily_stop": {
+    "0.25": 0.172,
+    "0.5": 0.218,
+    "1": 0.268,
+    "2": 0.316,
+    "5": 0.436,
+    "10": 0.649
+   },
+   "share_of_houses_whose_nearest_stop_is_part_week": 0.497
+  },
+  "Fayette": {
+   "fips": "42051",
+   "acs_occupied_households": 55182,
+   "houses_placed": 5518,
+   "blocks_with_houses": 2890,
+   "blocks_total": 5114,
+   "location_source": {
+    "fema_residential": 5401,
+    "large_building_repeat": 44,
+    "fema_multifamily_repeat": 28,
+    "ms_footprint": 25,
+    "road_point": 19,
+    "block_point": 1
+   },
+   "share_on_fema_residential_building": 0.9839,
+   "share_on_any_building_footprint": 0.9964,
+   "fema_residential_candidates": 73724,
+   "bg_share_correlation": 0.9997,
+   "bg_share_max_abs_diff_pct_points": 0.016,
+   "bus_stops_in_county": 144,
+   "bus_stops_any_weekday_service": 138,
+   "bus_stops_daily_service": 138,
+   "bus_stops_by_service_days": {
+    "0": 6,
+    "5": 138
+   },
+   "hub": {
+    "rule": "busiest daily bus stop location within 2 mi of the centre of households",
+    "stop_name": "Uniontown Hub",
+    "stop_id": "101",
+    "weekday_trips_avg": 60.0,
+    "routes": "Brownsville / Uniontown | Connellsville | Masontown / Fairchance | Pittsburgh Commuter | Uniontown A | Uniontown B/ Nemacolin",
+    "dist_from_centre_mi": 1.88,
+    "dist_house_to_hub_mi": {
+     "mean": 8.64,
+     "p25": 3.13,
+     "median": 9.4,
+     "p75": 12.35,
+     "p90": 16.06,
+     "max": 24.49
+    },
+    "share_within_mi_of_hub": {
+     "2": 0.19,
+     "5": 0.305,
+     "10": 0.558,
+     "15": 0.855,
+     "20": 0.973
+    },
+    "road_dist_house_to_hub_mi": {
+     "mean": 10.04,
+     "p25": 3.72,
+     "median": 10.66,
+     "p75": 14.01,
+     "p90": 18.77,
+     "max": 30.87
+    },
+    "share_within_road_mi_of_hub": {
+     "2": 0.166,
+     "5": 0.281,
+     "10": 0.47,
+     "15": 0.791,
+     "20": 0.934
+    },
+    "road_to_straight_ratio": 1.162,
+    "house_to_road_offset_mi": {
+     "median": 0.013,
+     "max": 0.48
+    },
+    "road_network_miles": 3126.8,
+    "share_of_network_connected_to_hub": 0.9972
+   },
+   "dist_house_to_centre_mi_mean": 8.44,
+   "dist_house_to_nearest_stop_any_weekday_mi": {
+    "mean": 2.03,
+    "p25": 0.26,
+    "median": 0.81,
+    "p75": 3.01,
+    "p90": 5.94,
+    "max": 15.22
+   },
+   "dist_house_to_nearest_daily_stop_mi": {
+    "mean": 2.03,
+    "p25": 0.26,
+    "median": 0.81,
+    "p75": 3.01,
+    "p90": 5.94,
+    "max": 15.22
+   },
+   "share_within_mi_of_stop_any_weekday": {
+    "0.25": 0.238,
+    "0.5": 0.412,
+    "1": 0.541,
+    "2": 0.682,
+    "5": 0.863,
+    "10": 0.982
+   },
+   "share_within_mi_of_daily_stop": {
+    "0.25": 0.238,
+    "0.5": 0.412,
+    "1": 0.541,
+    "2": 0.682,
+    "5": 0.863,
+    "10": 0.982
+   },
+   "share_of_houses_whose_nearest_stop_is_part_week": 0.0
+  },
+  "Cameron": {
+   "fips": "42023",
+   "acs_occupied_households": 2216,
+   "houses_placed": 222,
+   "blocks_with_houses": 135,
+   "blocks_total": 621,
+   "location_source": {
+    "fema_residential": 218,
+    "road_point": 3,
+    "ms_footprint": 1
+   },
+   "share_on_fema_residential_building": 0.982,
+   "share_on_any_building_footprint": 0.9865,
+   "fema_residential_candidates": 3600,
+   "bg_share_correlation": 0.9999,
+   "bg_share_max_abs_diff_pct_points": 0.104,
+   "bus_stops_in_county": 6,
+   "bus_stops_any_weekday_service": 6,
+   "bus_stops_daily_service": 4,
+   "bus_stops_by_service_days": {
+    "1": 2,
+    "5": 4
+   },
+   "hub": {
+    "rule": "busiest daily bus stop location within 2 mi of the centre of households",
+    "stop_name": "4th and Spruce",
+    "stop_id": "2122",
+    "weekday_trips_avg": 8.4,
+    "routes": "Emporium Express | Friday Shopping Trip",
+    "dist_from_centre_mi": 0.34,
+    "dist_house_to_hub_mi": {
+     "mean": 2.55,
+     "p25": 0.39,
+     "median": 0.83,
+     "p75": 3.87,
+     "p90": 6.88,
+     "max": 19.44
+    },
+    "share_within_mi_of_hub": {
+     "2": 0.671,
+     "5": 0.82,
+     "10": 0.941,
+     "15": 0.982,
+     "20": 1.0
+    },
+    "road_dist_house_to_hub_mi": {
+     "mean": 3.36,
+     "p25": 0.55,
+     "median": 1.05,
+     "p75": 4.18,
+     "p90": 8.2,
+     "max": 28.56
+    },
+    "share_within_road_mi_of_hub": {
+     "2": 0.658,
+     "5": 0.779,
+     "10": 0.923,
+     "15": 0.941,
+     "20": 0.964
+    },
+    "road_to_straight_ratio": 1.318,
+    "house_to_road_offset_mi": {
+     "median": 0.014,
+     "max": 0.12
+    },
+    "road_network_miles": 628.1,
+    "share_of_network_connected_to_hub": 0.954
+   },
+   "dist_house_to_centre_mi_mean": 2.5,
+   "dist_house_to_nearest_stop_any_weekday_mi": {
+    "mean": 2.22,
+    "p25": 0.13,
+    "median": 0.37,
+    "p75": 3.29,
+    "p90": 6.44,
+    "max": 19.12
+   },
+   "dist_house_to_nearest_daily_stop_mi": {
+    "mean": 2.23,
+    "p25": 0.16,
+    "median": 0.37,
+    "p75": 3.29,
+    "p90": 6.44,
+    "max": 19.12
+   },
+   "share_within_mi_of_stop_any_weekday": {
+    "0.25": 0.45,
+    "0.5": 0.541,
+    "1": 0.644,
+    "2": 0.698,
+    "5": 0.842,
+    "10": 0.946
+   },
+   "share_within_mi_of_daily_stop": {
+    "0.25": 0.446,
+    "0.5": 0.541,
+    "1": 0.644,
+    "2": 0.698,
+    "5": 0.842,
+    "10": 0.946
+   },
+   "share_of_houses_whose_nearest_stop_is_part_week": 0.212
+  }
+ },
+ "restricted_land": {
+  "restricted_kinds": [
+   "game_lands",
+   "state_park",
+   "wild_natural"
+  ],
+  "rule": "drones may not be launched from, landed on or operated from State Game Lands, State Parks or State Forest Wild and Natural Areas without permission; overflight is not clearly banned, but this study routes flights around them (project assumption); other State Forest land is treated as flyable",
+  "shrink_m": 2,
+  "counties": {
+   "Crawford": {
+    "restricted_share_of_county_area": 0.07,
+    "other_state_forest_share_of_county_area": 0.0002,
+    "houses_in_restricted_land": 0,
+    "houses_only_reachable_over_restricted_land": 1,
+    "houses_whose_straight_flight_from_hub_crosses": 982,
+    "same_within_10_straight_miles_of_hub": 76,
+    "houses_within_10_straight_miles_of_hub": 1752,
+    "mean_drone_dist_to_hub_mi": 11.0,
+    "mean_straight_dist_to_hub_mi": 10.74,
+    "mean_extra_mi_for_houses_that_detour": 0.92,
+    "max_extra_mi": 5.99,
+    "houses_within_10_mi_straight_but_not_by_detour": 36,
+    "mean_drone_dist_to_nearest_stop_mi": 3.89,
+    "mean_drone_dist_to_nearest_daily_stop_mi": 8.43,
+    "obstacle_corners": 4523
+   },
+   "Fayette": {
+    "restricted_share_of_county_area": 0.1033,
+    "other_state_forest_share_of_county_area": 0.0272,
+    "houses_in_restricted_land": 0,
+    "houses_only_reachable_over_restricted_land": 10,
+    "houses_whose_straight_flight_from_hub_crosses": 312,
+    "same_within_10_straight_miles_of_hub": 31,
+    "houses_within_10_straight_miles_of_hub": 3077,
+    "mean_drone_dist_to_hub_mi": 8.67,
+    "mean_straight_dist_to_hub_mi": 8.64,
+    "mean_extra_mi_for_houses_that_detour": 0.57,
+    "max_extra_mi": 6.49,
+    "houses_within_10_mi_straight_but_not_by_detour": 6,
+    "mean_drone_dist_to_nearest_stop_mi": 2.04,
+    "mean_drone_dist_to_nearest_daily_stop_mi": 2.04,
+    "obstacle_corners": 5179
+   },
+   "Cameron": {
+    "restricted_share_of_county_area": 0.2218,
+    "other_state_forest_share_of_county_area": 0.3761,
+    "houses_in_restricted_land": 2,
+    "houses_only_reachable_over_restricted_land": 4,
+    "houses_whose_straight_flight_from_hub_crosses": 22,
+    "same_within_10_straight_miles_of_hub": 9,
+    "houses_within_10_straight_miles_of_hub": 209,
+    "mean_drone_dist_to_hub_mi": 2.6,
+    "mean_straight_dist_to_hub_mi": 2.55,
+    "mean_extra_mi_for_houses_that_detour": 0.48,
+    "max_extra_mi": 1.93,
+    "houses_within_10_mi_straight_but_not_by_detour": 0,
+    "mean_drone_dist_to_nearest_stop_mi": 2.28,
+    "mean_drone_dist_to_nearest_daily_stop_mi": 2.29,
+    "obstacle_corners": 7893
+   }
+  }
+ }
+}

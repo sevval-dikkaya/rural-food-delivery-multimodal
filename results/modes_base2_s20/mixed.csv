@@ -1,0 +1,28 @@
+county,mix,first,drone_class,second,pool,drone_served,second_served,covered,coverage_pct,drones,second_vehicles,total_cost_day,cost_per_delivery,co2_kg_day,g_co2_per_delivery,suggested
+Crawford,Drone from hub LOW + Van,Drone from hub,LOW,Van,3384,1178,2206,3384,100.0,9,9,6675.0,1.97,1377.8,407.0,False
+Crawford,Drone from hub LOW + Van + drones LOW,Drone from hub,LOW,Van + drones LOW,3384,1178,2203,3381,99.9,9,7,5568.0,1.65,554.2,164.0,False
+Crawford,Drone from hub MID + Van,Drone from hub,MID,Van,3384,1706,1678,3384,100.0,13,7,7586.0,2.24,1130.1,334.0,False
+Crawford,Drone from hub MID + Van + drones LOW,Drone from hub,MID,Van + drones LOW,3384,1706,1674,3380,99.9,13,6,6977.0,2.06,583.5,173.0,False
+Crawford,Drone from hub HIGH + Van,Drone from hub,HIGH,Van,3384,1045,2339,3384,100.0,2,9,6605.0,1.95,1374.8,406.0,False
+Crawford,Drone from hub HIGH + Van + drones LOW,Drone from hub,HIGH,Van + drones LOW,3384,1045,2336,3381,99.9,2,7,5494.0,1.62,507.3,150.0,True
+Crawford,Bus + drones LOW + Van,Bus + drones,LOW,Van,3384,1229,2155,3384,100.0,20,9,7773.0,2.3,1393.4,412.0,False
+Crawford,Bus + drones MID + Van,Bus + drones,MID,Van,3384,1380,2004,3384,100.0,20,8,8282.0,2.45,1264.9,374.0,False
+Crawford,Bus + robots + Van,Bus + robots,Pod,Van,3384,1052,2332,3384,100.0,13,9,7376.0,2.18,1411.7,417.0,False
+Fayette,Drone from hub LOW + Van,Drone from hub,LOW,Van,5518,1935,3583,5518,100.0,15,11,8122.0,1.47,1521.5,276.0,True
+Fayette,Drone from hub LOW + Van + drones LOW,Drone from hub,LOW,Van + drones LOW,5518,1935,3580,5515,99.9,15,11,8145.0,1.48,706.3,128.0,False
+Fayette,Drone from hub MID + Van,Drone from hub,MID,Van,5518,3018,2500,5518,100.0,24,8,11047.0,2.0,1274.9,231.0,False
+Fayette,Drone from hub MID + Van + drones LOW,Drone from hub,MID,Van + drones LOW,5518,3018,2497,5515,99.9,24,8,11017.0,2.0,674.9,122.0,False
+Fayette,Drone from hub HIGH + Van,Drone from hub,HIGH,Van,5518,1674,3844,5518,100.0,3,12,8532.0,1.55,1576.8,286.0,False
+Fayette,Drone from hub HIGH + Van + drones LOW,Drone from hub,HIGH,Van + drones LOW,5518,1674,3842,5516,100.0,3,11,8284.0,1.5,640.6,116.0,False
+Fayette,Bus + drones LOW + Van,Bus + drones,LOW,Van,5518,745,4773,5518,100.0,50,14,12233.0,2.22,1658.0,300.0,False
+Fayette,Bus + drones MID + Van,Bus + drones,MID,Van,5518,832,4686,5518,100.0,50,14,12571.0,2.28,1647.6,299.0,False
+Fayette,Bus + robots + Van,Bus + robots,Pod,Van,5518,640,4878,5518,100.0,13,14,9864.0,1.79,1674.2,303.0,False
+Cameron,Drone from hub LOW + Van,Drone from hub,LOW,Van,222,188,34,222,100.0,2,1,1195.0,5.38,125.8,567.0,False
+Cameron,Drone from hub LOW + Van + drones LOW,Drone from hub,LOW,Van + drones LOW,222,188,32,220,99.1,2,1,1158.0,5.26,58.3,265.0,True
+Cameron,Drone from hub MID + Van,Drone from hub,MID,Van,222,206,16,222,100.0,1,1,1273.0,5.73,75.1,338.0,False
+Cameron,Drone from hub MID + Van + drones LOW,Drone from hub,MID,Van + drones LOW,222,206,14,220,99.1,1,1,1247.0,5.67,34.5,157.0,False
+Cameron,Drone from hub HIGH + Van,Drone from hub,HIGH,Van,222,181,41,222,100.0,1,1,1221.0,5.5,133.9,603.0,False
+Cameron,Drone from hub HIGH + Van + drones LOW,Drone from hub,HIGH,Van + drones LOW,222,181,39,220,99.1,1,1,1179.0,5.36,55.9,254.0,False
+Cameron,Bus + drones LOW + Van,Bus + drones,LOW,Van,222,10,212,222,100.0,10,1,1488.0,6.7,157.7,710.0,False
+Cameron,Bus + drones MID + Van,Bus + drones,MID,Van,222,20,202,222,100.0,10,1,1499.0,6.75,163.3,736.0,False
+Cameron,Bus + robots + Van,Bus + robots,Pod,Van,222,132,90,222,100.0,2,1,1295.0,5.83,141.2,636.0,False

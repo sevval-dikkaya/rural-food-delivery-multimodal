@@ -1,0 +1,54 @@
+county,stop_id,stop_name,boxes
+Crawford,10,Chovys,3
+Crawford,105,Willow St and S Cottage Ave,3
+Crawford,110,Poplar St and Fairmont Ave,2
+Crawford,112,Meadville Medical Center Grove Street,1
+Crawford,116,Liberty St and Willow St,4
+Crawford,117,Liberty St and Lamont Dr,8
+Crawford,12,Conneaut Lake Rd At McDonalds,17
+Crawford,134,Crawford County Courthouse,100
+Crawford,141,Randolph Ln and N Grant St,1
+Crawford,144,Washington St and Hartman St,3
+Crawford,145,Hillcrest,5
+Crawford,146,Meadville Area Recreation Complex,11
+Crawford,26,Vernon Place,60
+Crawford,34,Willow St and Park Ave,2
+Crawford,341,Water Street,240
+Crawford,38,Erie Bank,1
+Crawford,4,CATA Office Meadville,726
+Crawford,41,Chestnut St and Market St,480
+Crawford,417,Spring St,6
+Crawford,44,Meadville Medical Center - Liberty Stree,1
+Crawford,47,N Main and Henry St,1
+Crawford,48,N Main St and E College Ave,3
+Crawford,50,N Main St and Byllesby Ave,6
+Crawford,52,N Main St and Sunset Dr,7
+Crawford,53,N Main St and Jackson Park Dr,2
+Crawford,6,Holland Towers,1
+Crawford,7,Park Avenue Plaza,17
+Crawford,77,N Main St Near Pitts,3
+Crawford,78,N Main St Near Trinity Lutheran Church,1
+Crawford,79,Baldwin St and Allegheny St,5
+Crawford,8,Giant Eagle - Meadville,1
+Crawford,80,Baldwin Ave and Prospect St,3
+Crawford,81,Baldwin Ave and Glenwood Ave,2
+Crawford,82,Baldwin Ave and Dick St,5
+Crawford,83,William Gill Commons,6
+Crawford,9,Wesbury - Vernon Square,23
+Crawford,90,Spring St and 102,6
+Crawford,91,Dunham Rd and 102,2
+Fayette,100,Transfer Center,100
+Fayette,102,Transit Center,60
+Fayette,109,Uniontown Mall,20
+Fayette,110,Uniontown Hospital,80
+Fayette,112,Uniontown Walmart / Fayette Crossing Pla,20
+Fayette,140,Connellsville St,100
+Fayette,161,Fayette Industrial Park,40
+Fayette,162,Fayette St,260
+Fayette,198,Mt. Vernon Towers,160
+Fayette,228,Rt 51 Park & Ride,40
+Fayette,251,Uniontown High School,60
+Fayette,254,Uniontown Shopping Center,60
+Cameron,1480,ROUTE 120 & BROAD,20
+Cameron,2113,RITE AID EMPORIUM,80
+Cameron,2116,ROUTE 120 & ROUTE 46,40

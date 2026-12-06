@@ -1,0 +1,31 @@
+county,label,vehicles,staff,fee,total
+Crawford,Van with driver,0.45999999999999996,1.76,0.0,2.21
+Crawford,Drone from hub · LOW,0.364,0.48,0.0,0.85
+Crawford,Drone from hub · MID,1.522,0.33,0.0,1.85
+Crawford,Drone from hub · HIGH,0.318,0.54,0.0,0.86
+Crawford,Van + drones · LOW,0.47,1.47,0.0,1.93
+Crawford,Van + drones · MID,0.71,1.03,0.0,1.74
+Crawford,Van + drones · HIGH,0.52,1.03,0.0,1.55
+Crawford,Bus + drones · LOW,0.73,0.46,0.5,1.69
+Crawford,Bus + drones · MID,1.4,0.41,0.5,2.31
+Crawford,Bus + robots,0.55,0.54,0.5,1.58
+Fayette,Van with driver,0.34,1.44,0.0,1.78
+Fayette,Drone from hub · LOW,0.363,0.29,0.0,0.65
+Fayette,Drone from hub · MID,1.624,0.37,0.0,2.0
+Fayette,Drone from hub · HIGH,0.30600000000000005,0.34,0.0,0.64
+Fayette,Van + drones · LOW,0.42000000000000004,1.35,0.0,1.77
+Fayette,Van + drones · MID,0.63,0.9,0.0,1.53
+Fayette,Van + drones · HIGH,0.4,0.72,0.0,1.12
+Fayette,Bus + drones · LOW,2.03,2.28,0.5,4.81
+Fayette,Bus + drones · MID,2.19,2.04,0.5,4.73
+Fayette,Bus + robots,0.53,0.88,0.5,1.91
+Cameron,Van with driver,0.64,2.23,0.0,2.86
+Cameron,Drone from hub · LOW,0.219,3.01,0.0,3.22
+Cameron,Drone from hub · MID,0.775,2.74,0.0,3.52
+Cameron,Drone from hub · HIGH,0.34099999999999997,3.12,0.0,3.46
+Cameron,Van + drones · LOW,0.6,2.25,0.0,2.85
+Cameron,Van + drones · MID,0.8700000000000001,2.25,0.0,3.12
+Cameron,Van + drones · HIGH,0.78,2.25,0.0,3.03
+Cameron,Bus + drones · LOW,28.05,56.51,0.5,85.06
+Cameron,Bus + drones · MID,14.19,28.25,0.5,42.95
+Cameron,Bus + robots,0.43,4.28,0.5,5.21

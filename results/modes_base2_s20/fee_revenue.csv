@@ -1,0 +1,10 @@
+county,mode,variant,boxes_per_day,fee_per_day,fee_per_year_one_day_a_month,reachable_households,delivery_days_per_month_for_all,fee_per_year_all_reachable
+Crawford,Bus + drones,LOW,1229,614.0,7374.0,1688,2,10128.0
+Crawford,Bus + drones,MID,1380,690.0,8280.0,2194,2,13164.0
+Fayette,Bus + drones,LOW,745,372.0,4470.0,4921,7,29526.0
+Fayette,Bus + drones,MID,832,416.0,4992.0,5303,7,31818.0
+Cameron,Bus + drones,LOW,10,5.0,60.0,189,19,1134.0
+Cameron,Bus + drones,MID,20,10.0,120.0,205,11,1230.0
+Crawford,Bus + robots,Pod,1052,526.0,6312.0,1493,2,8958.0
+Fayette,Bus + robots,Pod,640,320.0,3840.0,4400,7,26400.0
+Cameron,Bus + robots,Pod,132,66.0,792.0,177,2,1062.0
